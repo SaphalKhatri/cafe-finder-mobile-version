@@ -17,12 +17,18 @@ The application focuses on location-based cafe discovery, map exploration, and a
       <strong>Discover Cafes</strong>
     </td>
     <td align="center">
+      <strong>Details</strong>
+    </td>
+    <td align="center">
       <strong>Explore Map</strong>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="./screenshots/homepage.jpg" width="220" alt="CafeFinder Home Screen" />
+    </td>
+    <td align="center">
+      <img src="./screenshots/detail.jpg" width="220" alt="CafeFinder Home Screen" />
     </td>
     <td align="center">
       <img src="./screenshots/map.jpg" width="220" alt="CafeFinder Map Screen" />
