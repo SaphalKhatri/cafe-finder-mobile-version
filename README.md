@@ -7,10 +7,12 @@ A mobile application that helps users discover nearby cafes and explore places t
 CafeFinder is the mobile version of my CafeFinder project, developed to provide a convenient way for users to discover cafes directly from their smartphones.
 
 The application focuses on location-based cafe discovery, map exploration, and a simple user experience.
-## Discover Cafes
-![Home Screen](./homepage.jpg)
-![Map Screen](./map.jpg)
 
+## Discover Cafes
+
+![Home Screen](./screenshots/homepage.jpg)
+
+![Map Screen](./screenshots/map.jpg)
 ## Features
 
 - **Discover Cafes** – Find cafes and coffee shops around you.
