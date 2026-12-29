@@ -8,8 +8,8 @@ CafeFinder is the mobile version of my CafeFinder project, developed to provide 
 
 The application focuses on location-based cafe discovery, map exploration, and a simple user experience.
 ## Discover Cafes
-![Home Screen](homepage.webp)
-![Map Screen](map.jpg)
+![Home Screen](./homepage.jpg)
+![Map Screen](./map.jpg)
 
 ## Features
 
